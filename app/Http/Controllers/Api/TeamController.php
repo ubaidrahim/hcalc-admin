@@ -18,7 +18,7 @@ class TeamController extends Controller
                 'name' => $item->name ?? null,
                 'designation' => $item->designation ?? null,
                 'brief' => $item->brief ?? null,
-                'image' => $item->image ? asset($item->image) : null,
+                'image' => $item->image ? $item->image : null,
                 'facebook' => $item->facebook ?? null,
                 'linkedin' => $item->linkedin ?? null,
                 'github' => $item->github ?? null,
